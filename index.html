@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stored Procedure Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Stored Procedure Tracker</h1>
+
+        <!-- Select Folder -->
+        <div class="card">
+
+            <h3>Select Project Folder</h3>
+
+            <input
+                type="file"
+                id="folderPicker"
+                webkitdirectory
+                directory
+                multiple
+            >
+
+            <button id="btnScan">
+                Scan Selected Folder
+            </button>
+
+            <div id="message"></div>
+
+        </div>
+
+        <!-- Search -->
+        <div class="card">
+
+            <input
+                type="text"
+                id="txtSearch"
+                placeholder="Search Project / SP / File..."
+            >
+
+        </div>
+
+        <!-- Result Count -->
+        <div class="card">
+
+            <strong>Total Records :
+                <span id="recordCount">0</span>
+            </strong>
+
+        </div>
+
+        <!-- Results -->
+        <div class="table-container">
+
+            <table id="resultTable">
+
+                <thead>
+
+                    <tr>
+                        <th>Project</th>
+                        <th>Stored Procedure</th>
+                        <th>File</th>
+                        <th>Path</th>
+                        <th>Line Numbers</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
